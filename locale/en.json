@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shanhai Host Manager",
+    "description": "Save SSH hosts with their accounts and passwords (encrypted locally) and open the sidebar entry \"Host manager\" to manage hosts and their projects: each project maps a local root directory to a remote target directory. Four tools (host_profiles, host_exec, host_put, host_get) let DSH run commands and upload files on the hosts. Click \"Deploy\" and the agent scans the project root, identifies frontend/backend services, builds, uploads, restarts services and reports. host_exec can run arbitrary commands on the host — only save credentials of hosts you are authorized to operate."
+  }
+}

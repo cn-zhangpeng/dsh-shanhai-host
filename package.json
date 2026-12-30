@@ -1,0 +1,60 @@
+{
+  "name": "dsh-shanhai-host",
+  "version": "0.1.0",
+  "description": "主机管理：保存 SSH 主机凭据，提供 host_profiles / host_exec / host_put / host_get 工具让 DSH 直接操作主机；主机下挂项目（本地根目录 ↔ 远端目录），一键开始部署，Agent 自动扫描根目录、构建、上传并重启服务。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "icon.svg",
+    "locale",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dependencies": {
+    "ssh2": "^1.16.0"
+  },
+  "scripts": {
+    "test": "node tests/smoke-lib.mjs && node tests/smoke-host.mjs && node tests/smoke-client.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "shanhai",
+    "host",
+    "ssh",
+    "deploy",
+    "devops"
+  ],
+  "author": {
+    "name": "山海紫穹",
+    "url": "https://github.com/cn-zhangpeng"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cn-zhangpeng/dsh-shanhai-host.git"
+  },
+  "license": "MIT"
+}
